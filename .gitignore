@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
+
+# VS Code settings
+.vscode/
+
+# Codeforces helper folder
+.cph/
+
+# Logs
+*.log
+*.cpp
